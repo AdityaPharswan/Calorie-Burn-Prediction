@@ -170,19 +170,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## Future Enhancements
-
-- [ ] Add more exercise types and activities
-- [ ] Include BMI calculator
-- [ ] Export prediction history to CSV
-- [ ] Add visualization charts for trends
-- [ ] User authentication and profile management
-- [ ] Mobile app version
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## Acknowledgments
 
 - Dataset source: Exercise and calorie burn data
@@ -193,6 +180,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions or feedback, please open an issue on GitHub.
 
----
-
-**Built with ❤️ using Streamlit and XGBoost | 2026**
