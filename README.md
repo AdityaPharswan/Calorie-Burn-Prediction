@@ -5,7 +5,7 @@ A minimalistic web application that predicts the number of calories burned durin
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red.svg)
 ![XGBoost](https://img.shields.io/badge/XGBoost-ML-green.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 
 ## Overview
 
@@ -19,14 +19,6 @@ This project uses the XGBoost regression algorithm to predict calories burned ba
 - **Session Summary**: Displays key metrics including duration, heart rate, and calories per minute
 - **Data Exploration**: View sample dataset directly in the app
 - **Responsive Design**: Works seamlessly on different screen sizes
-
-## Design
-
-The application features a warm **coffee-themed color palette**:
-- **#561C24** - Dark burgundy (buttons, primary elements)
-- **#6D2932** - Medium burgundy (headers, accents)
-- **#C7B7A3** - Beige (borders, secondary elements)
-- **#E8D8C4** - Light cream (background)
 
 ## Technology Stack
 
